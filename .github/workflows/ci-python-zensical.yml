@@ -137,7 +137,7 @@ jobs:
           uv run python -m se_regimes_pilot report | tee pilot.log
 
           # --- assert correctness ---
-          grep -q "Failed: 0" pilot.log
+          grep -q ", 0 failed" pilot.log
 
           # --- verify artifact ---
           test -f reports/stress_report.md
